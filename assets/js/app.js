@@ -18,6 +18,7 @@
       retail: "retail · MOQ ",
       src: "sourcing · price on request",
       sendEmail: "Send by email",
+      orEmail: "or email us",
       copy: "Copy list",
       copied: "List copied — paste it anywhere",
       emptyH: "Nothing requested yet.",
@@ -35,6 +36,7 @@
       retail: "harga · min. ",
       src: "sourcing · harga menyusul",
       sendEmail: "Kirim lewat email",
+      orEmail: "atau email kami",
       copy: "Salin daftar",
       copied: "Daftar tersalin",
       emptyH: "Belum ada permintaan.",
@@ -69,6 +71,9 @@
     st.textContent = [
       '.lang-switch{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);padding:6px 10px;border-radius:2px}',
       '.lang-switch:hover{color:var(--ink);border-color:var(--ink)}',
+      '.mail-alt{display:inline-flex;align-items:center;font-size:12.5px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:1px;margin-left:14px;white-space:nowrap}',
+      '.mail-alt:hover{color:var(--ink);border-color:var(--ink)}',
+      '@media (max-width:640px){.mail-alt{margin-left:0;margin-top:10px}}',
       '.card.is-sourcing .card-media{border:1px dashed var(--line)}',
       /* 实拍图：有图时铺满卡片，没图维持线条图标 */
       '.card-media.has-photo{background:#fff}',
@@ -428,6 +433,26 @@
       }
     });
   }
+  /* 双通道：每个 WhatsApp 主按钮后面补一个「or email us」文字链 */
+  function addEmailCTA() {
+    if (!S.email) return;
+    var subject = encodeURIComponent("Enquiry — " + (S.brand || "") + " parts");
+    var body = encodeURIComponent("Hi " + (S.brand || "") + ", I would like a price for a part.");
+    $$("a[data-wa]").forEach(function (a) {
+      if (!a.className || a.className.indexOf("btn") < 0) return;
+      if (a.className.indexOf("wa-float") >= 0) return;
+      if (a.getAttribute("data-mail-added") === "1") return;
+      a.setAttribute("data-mail-added", "1");
+      var m = document.createElement("a");
+      m.className = "mail-alt";
+      m.href = "mailto:" + S.email + "?subject=" + subject + "&body=" + body;
+      m.textContent = T("orEmail");
+      m.addEventListener("click", function () {
+        track("email_click", { where: a.getAttribute("data-wa") || "" });
+      });
+      a.parentNode.insertBefore(m, a.nextSibling);
+    });
+  }
   function fixWaFloat() {
     var wa = $(".wa-float");
     if (!wa) return;
@@ -535,6 +560,7 @@
 
       fixEmail();
       fixWaFloat();
+      addEmailCTA();
       addSourcingNav();
       addCanonical();
       addOrgSchema();

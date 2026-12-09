@@ -12,7 +12,7 @@ window.SHOP = {
 
   /* 留空 = 全站不显示邮箱按钮（比显示 .example 假邮箱安全）
      买了域名、开了 Cloudflare Email Routing 之后填进来即可 */
-  email: "",
+  email: "yulongde2025@gmail.com",
 
   currency: "USD",
   currencySymbol: "$",
