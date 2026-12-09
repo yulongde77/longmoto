@@ -70,6 +70,13 @@
       '.lang-switch{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);padding:6px 10px;border-radius:2px}',
       '.lang-switch:hover{color:var(--ink);border-color:var(--ink)}',
       '.card.is-sourcing .card-media{border:1px dashed var(--line)}',
+      /* 实拍图：有图时铺满卡片，没图维持线条图标 */
+      '.card-media.has-photo{background:#fff}',
+      '.card-photo{display:block;width:100%;height:100%;object-fit:cover}',
+      '.pdp-main.has-photo{padding:0;background:#fff;overflow:hidden}',
+      '.pdp-main.has-photo .card-photo{max-height:520px;object-fit:contain;background:#fff}',
+      '.line-thumb.has-photo{padding:0;overflow:hidden;background:#fff}',
+      '.line-thumb.has-photo .card-photo{object-fit:cover}',
       '.card.is-sourcing .card-price b{font-family:var(--sans);font-size:14px;letter-spacing:.02em}',
       '.notice{margin:18px 0 0;padding:12px 14px;border-left:2px solid var(--accent);background:#fff;font-size:12.5px;color:var(--muted)}',
       '.trade{margin-top:34px;border-top:1px solid var(--line);padding-top:26px}',
@@ -205,13 +212,20 @@
   }
 
   /* ---------- 列表渲染 ---------- */
+  /* 有实图就用实图，没有就退回线条图标 */
+  function media(p) {
+    if (p.photo) {
+      return '<img class="card-photo" src="' + p.photo + '" alt="' + pf(p, "title") + '" loading="lazy">';
+    }
+    return icon(p.icon);
+  }
   function card(p) {
     var price = (p.retail == null)
       ? '<div class="card-price"><b>' + T("ask") + '</b><span>' + T("src") + '</span></div>'
       : '<div class="card-price"><b>' + money(p.retail) + '</b><span>' + T("retail") + p.moq + '</span></div>';
     return '<article class="card' + (p.retail == null ? " is-sourcing" : "") + '">' +
-      '<a class="card-media" href="product.html?id=' + p.id + '" style="background:' + p.tint + '">' +
-      (p.tag ? '<span class="tag">' + p.tag + '</span>' : "") + icon(p.icon) + '</a>' +
+      '<a class="card-media' + (p.photo ? " has-photo" : "") + '" href="product.html?id=' + p.id + '" style="background:' + p.tint + '">' +
+      (p.tag ? '<span class="tag">' + p.tag + '</span>' : "") + media(p) + '</a>' +
       '<div class="card-body">' +
       '<a href="product.html?id=' + p.id + '"><h3 class="card-title">' + pf(p, "title") + '</h3></a>' +
       '<div class="card-sub">' + pf(p, "subtitle") + '</div>' + price + '</div></article>';
@@ -273,7 +287,7 @@
     }
 
     root.innerHTML =
-      '<div class="pdp-media"><div class="pdp-main" style="background:' + p.tint + '">' + icon(p.icon) + "</div></div>" +
+      '<div class="pdp-media"><div class="pdp-main' + (p.photo ? " has-photo" : "") + '" style="background:' + p.tint + '">' + media(p) + "</div></div>" +
       "<div>" +
         '<div class="eyebrow">' + pf(p, "subtitle") + "</div>" +
         "<h1>" + pf(p, "title") + "</h1>" +
@@ -363,7 +377,7 @@
     var ls = lines();
     box.innerHTML = ls.length ? ls.map(function (l) {
       return '<div class="line">' +
-        '<div class="line-thumb" style="background:' + l.p.tint + '">' + icon(l.p.icon) + "</div>" +
+        '<div class="line-thumb' + (l.p.photo ? " has-photo" : "") + '" style="background:' + l.p.tint + '">' + media(l.p) + "</div>" +
         '<div><div class="line-name">' + pf(l.p, "title") + "</div>" +
         '<div class="line-meta">MOQ ' + l.p.moq + " · wholesale " + l.p.wholesale + "</div></div>" +
         '<div style="display:flex;align-items:center;gap:16px">' +
