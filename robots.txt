@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /quote.html
 
-Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
+Sitemap: https://longmoto.yulongde2025.workers.dev/sitemap.xml
