@@ -168,7 +168,10 @@
     usb: '<rect x="24" y="26" width="16" height="22" rx="3"/><path d="M28 26v-6M36 26v-6"/><path d="M32 33l-2 5h4l-2 5"/>',
     cover: '<path d="M12 44c0-16 9-26 20-26s20 10 20 26"/><path d="M12 44h40"/><path d="M18 50h28"/>',
     lever: '<path d="M10 42h22l12-12"/><circle cx="46" cy="26" r="4"/><path d="M10 36v12"/>',
-    mat: '<rect x="12" y="24" width="40" height="20" rx="4"/><path d="M20 30v8M28 30v8M36 30v8M44 30v8"/>'
+    mat: '<rect x="12" y="24" width="40" height="20" rx="4"/><path d="M20 30v8M28 30v8M36 30v8M44 30v8"/>',
+    shield: '<path d="M32 10l16 6v13c0 12-8 20-16 25-8-5-16-13-16-25V16z"/><path d="M32 24v10"/>',
+    weight: '<rect x="22" y="18" width="20" height="26" rx="7"/><path d="M26 18v-4h12v4"/><path d="M22 30h20"/><path d="M28 44v6M36 44v6"/>',
+    plate: '<rect x="9" y="20" width="46" height="24" rx="2"/><rect x="15" y="26" width="34" height="12" rx="1"/>'
   };
   function icon(n, cls) {
     return '<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" ' +

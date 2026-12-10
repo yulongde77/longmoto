@@ -272,6 +272,249 @@ window.PRODUCTS = [
     ],
     bullets: ["High repeat purchase", "Low unit price, good for mixed containers", "Model list required before quoting"],
     idn: { title: "Karpet Bordes Motor", subtitle: "Karet potong per model" }
+  },
+
+  /* ---------- 合作工厂系列（兆翔 ZX 型号）---------- */
+
+  {
+    id: "bar-end-mirror",
+    title: "Bar-End Mirror, Billet Alloy",
+    subtitle: "6061 billet arm · convex glass · 8 & 10 mm adaptors",
+    retail: null,
+    wholesale: "on request",
+    moq: 30,
+    photo: "",
+    icon: "mirror",
+    tint: "#E8E3D8",
+    tag: "New",
+    blurb: "Bolt-on bar-end mirror with a machined arm. Fits any 22 mm bar once you pick the right adaptor — both 8 mm and 10 mm are in the box.",
+    specs: [
+      ["Material", "6061 billet aluminium arm, ABS shell"],
+      ["Glass", "Convex, anti-glare"],
+      ["Fitting", "8 mm and 10 mm adaptors included"],
+      ["Weight", "about 180 g per pair"],
+      ["Colour", "Matte black"],
+      ["Packing", "1 pair / box"]
+    ],
+    bullets: ["Universal — fits scooter and motorcycle bars", "Both adaptor sizes in the box", "Sample before bulk"],
+    idn: {
+      title: "Spion Bar-End Billet",
+      subtitle: "Lengan billet 6061 · kaca cembung · adaptor 8 & 10 mm",
+      blurb: "Spion ujung stang dengan lengan yang dimachining. Cocok untuk stang 22 mm, adaptor 8 mm dan 10 mm sudah termasuk."
+    }
+  },
+
+  {
+    id: "carbon-mirror",
+    title: "CNC Carbon-Look Mirror",
+    subtitle: "Machined arm · carbon-weave shell · convex glass",
+    retail: null,
+    wholesale: "on request",
+    moq: 30,
+    photo: "",
+    icon: "mirror",
+    tint: "#E4E1DC",
+    blurb: "The one buyers ask for by photo. Carbon-weave shell on a machined arm — sells on looks before anyone asks about the spec.",
+    specs: [
+      ["Material", "CNC aluminium arm, carbon-weave ABS shell"],
+      ["Glass", "Convex, anti-glare"],
+      ["Fitting", "8 mm and 10 mm adaptors"],
+      ["Weight", "about 200 g per pair"],
+      ["Finish", "Carbon weave, clear coat"],
+      ["Packing", "1 pair / box"]
+    ],
+    bullets: ["Highest-margin mirror in the range", "Sells on appearance", "Same fitting as the billet pair"],
+    idn: {
+      title: "Spion CNC Motif Karbon",
+      subtitle: "Lengan CNC · rumah carbon weave · kaca cembung",
+      blurb: "Model yang paling sering diminta lewat foto. Rumah carbon weave di lengan CNC — laku dari tampilannya."
+    }
+  },
+
+  {
+    id: "colour-mirror",
+    title: "Mirror, Colour Series",
+    subtitle: "Snake-skin and rainbow shells · full colour board",
+    retail: null,
+    wholesale: "on request",
+    moq: 50,
+    photo: "",
+    icon: "mirror",
+    tint: "#EAE4D8",
+    blurb: "One mirror, six shells. Order the colour board and let the shop pick — this is how the colour-series mirrors actually sell.",
+    specs: [
+      ["Material", "ABS shell, steel stem"],
+      ["Glass", "Convex, anti-glare"],
+      ["Fitting", "8 mm and 10 mm adaptors"],
+      ["Colours", "Snake-skin (3 variants) plus rainbow"],
+      ["Weight", "about 190 g per pair"],
+      ["Packing", "1 pair / box, colour board available"]
+    ],
+    bullets: ["Six shells from one SKU", "Colour board makes the sale in-store", "Low MOQ to test which colour moves"],
+    idn: {
+      title: "Spion Seri Warna",
+      subtitle: "Rumah snake-skin dan rainbow · papan warna lengkap",
+      blurb: "Satu spion, enam pilihan rumah. Pesan papan warnanya, pembeli pilih sendiri — begitulah seri warna terjual."
+    }
+  },
+
+  {
+    id: "mirror-crash-ball",
+    title: "Mirror with Crash Ball",
+    subtitle: "ABS shell · replaceable plastic protector",
+    retail: null,
+    wholesale: "on request",
+    moq: 50,
+    photo: "",
+    icon: "mirror",
+    tint: "#E6E2D9",
+    blurb: "The plastic ball takes the hit so the mirror does not. Cheap to replace, easy to explain — that is the whole sales pitch.",
+    specs: [
+      ["Material", "ABS shell, steel stem"],
+      ["Protector", "Replaceable plastic ball"],
+      ["Glass", "Convex, anti-glare"],
+      ["Fitting", "8 mm and 10 mm adaptors"],
+      ["Weight", "about 200 g per pair"],
+      ["Packing", "1 pair / box"]
+    ],
+    bullets: ["Ball absorbs the drop, mirror survives", "Spare balls can be sold separately", "Good fit for rental and delivery fleets"],
+    idn: {
+      title: "Spion dengan Bola Pelindung",
+      subtitle: "Rumah ABS · pelindung plastik bisa diganti",
+      blurb: "Bola plastiknya yang menahan benturan, bukan spionnya. Murah diganti, mudah dijelaskan."
+    }
+  },
+
+  {
+    id: "frame-hook",
+    title: "Frame Hook, Bolt-On",
+    subtitle: "Steel bracket · M8 bolt · 5 kg load",
+    retail: null,
+    wholesale: "on request",
+    moq: 100,
+    photo: "",
+    icon: "hook",
+    tint: "#EDE6DC",
+    blurb: "Bolts to a frame tube and takes a bag in one motion. The cheapest thing on your list that a rider will actually use every day.",
+    specs: [
+      ["Material", "Steel bracket, powder coated"],
+      ["Fixing", "M8 bolt, fits 22–28 mm tube"],
+      ["Load", "5 kg (tested)"],
+      ["Colours", "Black, gold"],
+      ["Weight", "about 60 g"],
+      ["Packing", "1 pc / bag"]
+    ],
+    bullets: ["Low unit price, high attach rate", "Pairs with any bag order", "Damage test video on request"],
+    idn: {
+      title: "Pengait Rangka Baut",
+      subtitle: "Bracket baja · baut M8 · beban 5 kg",
+      blurb: "Dipasang di rangka, langsung bisa menahan tas. Barang termurah di daftar yang tetap dipakai tiap hari."
+    }
+  },
+
+  {
+    id: "rocker-arm",
+    title: "Rocker Arm, Cast Steel",
+    subtitle: "OEM-spec replacement · heat treated",
+    retail: null,
+    wholesale: "on request",
+    moq: 50,
+    photo: "",
+    icon: "lever",
+    tint: "#E9E4DB",
+    blurb: "A wear part, not an accessory. Sells to repair shops because the old one fails, not because the new one looks good.",
+    specs: [
+      ["Material", "Cast steel, heat treated"],
+      ["Fits", "Specify model when ordering"],
+      ["Finish", "Black oxide"],
+      ["Weight", "about 120 g"],
+      ["Packing", "1 pc / bag"]
+    ],
+    bullets: ["Steady repeat demand from workshops", "Model-specific — tell us the bike", "Check sample against your original part"],
+    idn: {
+      title: "Rocker Arm Baja Cor",
+      subtitle: "Pengganti sesuai OEM · heat treated",
+      blurb: "Parts aus, bukan aksesori. Laku di bengkel karena yang lama rusak, bukan karena yang baru terlihat bagus."
+    }
+  },
+
+  {
+    id: "handguard-adv150",
+    title: "Handguard Set, ADV150",
+    subtitle: "Aluminium · model-specific · pair",
+    retail: null,
+    wholesale: "on request",
+    moq: 30,
+    photo: "",
+    icon: "shield",
+    tint: "#E7E4DA",
+    blurb: "ADV150 is one of the best-selling scooters in Indonesia and Thailand. This is the accessory every owner adds in the first month.",
+    specs: [
+      ["Material", "Aluminium bracket, ABS guard"],
+      ["Fits", "Honda ADV150 (2020 onward)"],
+      ["Finish", "Anodised black"],
+      ["Weight", "about 320 g per pair"],
+      ["Packing", "1 pair / box with bolts"]
+    ],
+    bullets: ["Fits a high-volume model in Indonesia and Thailand", "Bolts straight on, no drilling", "Also quote ADV160 on request"],
+    idn: {
+      title: "Handguard ADV150",
+      subtitle: "Aluminium · khusus model · sepasang",
+      blurb: "ADV150 termasuk skutik terlaris di Indonesia dan Thailand. Ini aksesori yang hampir semua pemilik pasang di bulan pertama."
+    }
+  },
+
+  {
+    id: "bar-end-slider",
+    title: "Bar-End Slider, Anodised",
+    subtitle: "Billet alloy + POM cap · black or gold",
+    retail: null,
+    wholesale: "on request",
+    moq: 100,
+    photo: "",
+    icon: "weight",
+    tint: "#EDE8DE",
+    blurb: "Protects the bar end when the bike goes down, and adds a bit of weight to calm the buzz. Two jobs, one cheap part.",
+    specs: [
+      ["Material", "Billet aluminium body, POM cap"],
+      ["Fixing", "M6 and M8 bolts included"],
+      ["Colours", "Black, gold"],
+      ["Weight", "about 60 g per pair"],
+      ["Packing", "1 pair / bag"]
+    ],
+    bullets: ["Pairs naturally with the bar-end mirrors", "Cuts handlebar vibration", "Very low unit cost"],
+    idn: {
+      title: "Slider Ujung Stang Anodized",
+      subtitle: "Billet alloy + tutup POM · hitam atau emas",
+      blurb: "Melindungi ujung stang saat motor jatuh, sekaligus menambah bobot untuk meredam getaran."
+    }
+  },
+
+  {
+    id: "plate-frame",
+    title: "Licence Plate Frame, Titanium",
+    subtitle: "Anodised alloy · rainbow finish · universal",
+    retail: null,
+    wholesale: "on request",
+    moq: 200,
+    photo: "",
+    icon: "plate",
+    tint: "#E8E5DB",
+    blurb: "The cheapest thing you can add to an order. Rainbow anodising is what sells it in Thailand and Vietnam right now.",
+    specs: [
+      ["Material", "Anodised aluminium"],
+      ["Finish", "Titanium rainbow, three-tone"],
+      ["Size", "Universal, fits standard plates"],
+      ["Fixing", "Bolts included"],
+      ["Weight", "about 70 g"],
+      ["Packing", "1 pc / bag"]
+    ],
+    bullets: ["Impulse item, near-zero decision time", "Perfect order-filler for carton rounding", "Rainbow finish is what the market asks for"],
+    idn: {
+      title: "Bingkai Plat Titanium",
+      subtitle: "Alloy anodized · warna rainbow · universal",
+      blurb: "Barang termurah yang bisa ditambahkan ke pesanan. Warna rainbow inilah yang laku di Thailand dan Vietnam sekarang."
+    }
   }
 
 ];
