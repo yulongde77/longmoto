@@ -45,245 +45,14 @@ window.SHOP = {
    ========================================================= */
 
 window.PRODUCTS = [
-
-  {
-    id: "handlebar-mount",
-    title: "Handlebar Phone Mount",
-    subtitle: "Aluminium clamp · silicone ball joint",
-    retail: 14.9,
-    wholesale: "$6.80 – 8.20",
-    moq: 50,
-    photo: "",
-    icon: "mount",
-    tint: "#EDE7DC",
-    tag: "Best seller",
-    blurb: "One hand to mount, one click to lock. The silicone ball joint holds its angle on bad roads — the plastic ones do not.",
-    specs: [
-      ["Material", "6061 aluminium clamp, ABS body"],
-      ["Clamp range", "22–32 mm handlebar"],
-      ["Rotation", "360° ball joint, locking ring"],
-      ["Water resistance", "IPX5 (rain, not submersion)"],
-      ["Weight", "118 g"],
-      ["Packing", "1 pc / box, 100 pcs / carton"]
-    ],
-    bullets: ["Fits scooter and motorcycle bars", "Screen stays readable in sunlight", "Sample available before bulk"],
-    idn: {
-      title: "Holder HP Handlebar",
-      subtitle: "Klem aluminium · engsel silikon",
-      blurb: "Sekali pasang, sekali klik. Engsel silikon tetap kencang di jalan rusak — yang plastik tidak."
-    }
-  },
-
-  {
-    id: "seat-cover",
-    title: "Sun-Proof Seat Cover",
-    subtitle: "Reflective weave · elastic hem",
-    retail: 11.5,
-    wholesale: "$4.90 – 6.10",
-    moq: 100,
-    photo: "",
-    icon: "seat",
-    tint: "#E7E3DA",
-    tag: "",
-    blurb: "Parked in the sun, a black seat hits 65°C. This cover keeps it under 42°C — measured, not claimed.",
-    specs: [
-      ["Top layer", "Aluminised reflective weave"],
-      ["Lining", "3 mm foam, non-slip"],
-      ["Fit", "Universal, elastic hem 95–130 cm"],
-      ["Heat test", "65°C → 41°C after 30 min, direct sun"],
-      ["Weight", "210 g"],
-      ["Packing", "1 pc / polybag, 60 pcs / carton"]
-    ],
-    bullets: ["Fits most scooters and underbones", "Folds into the underseat box", "Colour options: silver / black"],
-    idn: {
-      title: "Sarung Jok Anti Panas",
-      subtitle: "Anyaman reflektif · karet elastis",
-      blurb: "Jok hitam di bawah matahari bisa 65°C. Sarung ini menahannya di bawah 42°C — diukur, bukan klaim."
-    }
-  },
-
-  {
-    id: "cargo-hook",
-    title: "Steel Cargo Hook",
-    subtitle: "Load-rated 5 kg · no tools",
-    retail: 3.9,
-    wholesale: "$1.30 – 1.80",
-    moq: 200,
-    photo: "",
-    icon: "hook",
-    tint: "#EDE4DD",
-    tag: "",
-    blurb: "For the drink, the helmet, the bag of groceries. Bolts onto the bar in ten seconds and stays put over potholes.",
-    specs: [
-      ["Material", "Powder-coated steel"],
-      ["Load rating", "5 kg tested, static and ridden"],
-      ["Fitting", "Handlebar 22–28 mm, hex bolt included"],
-      ["Finish", "Matte black / chrome"],
-      ["Weight", "86 g"],
-      ["Packing", "1 pc / bag, 200 pcs / carton"]
-    ],
-    bullets: ["Ten-second install, one bolt", "Holds a 1.5 L bottle without swinging", "Great as a free add-on to bulk orders"],
-    idn: {
-      title: "Pengait Barang Baja",
-      subtitle: "Kuat 5 kg · tanpa alat",
-      blurb: "Untuk minuman, helm, atau belanjaan. Terpasang sepuluh detik dan tidak lepas di jalan bergelombang."
-    }
-  },
-
-  {
-    id: "helmet-lock",
-    title: "Helmet Lock &amp; Cable",
-    subtitle: "1.2 m coated cable · barrel lock",
-    retail: null,
-    wholesale: "Quote",
-    moq: 100,
-    photo: "",
-    icon: "lock",
-    tint: "#EAE4D6",
-    tag: "",
-    status: "sourcing",
-    blurb: "For riders who leave the helmet on the mirror and come back to nothing. Coated cable, so it does not mark the paint.",
-    specs: [
-      ["Cable", "1.2 m, 6 mm, PVC coated"],
-      ["Lock", "3-digit barrel, zinc alloy"],
-      ["Fitting", "Loops through helmet D-ring and bar"],
-      ["Colour", "Black, other colours by order"],
-      ["Packing", "1 pc / bag, 100 pcs / carton"]
-    ],
-    bullets: ["Cheap add-on that lifts order value", "No tools needed", "Popular with delivery riders"],
-    idn: { title: "Kunci Helm + Kabel", subtitle: "Kabel 1,2 m · kunci kombinasi" }
-  },
-
-  {
-    id: "mirror-pair",
-    title: "Universal Mirror Pair",
-    subtitle: "8 mm &amp; 10 mm threads · convex glass",
-    retail: null,
-    wholesale: "Quote",
-    moq: 100,
-    photo: "",
-    icon: "mirror",
-    tint: "#E6E1D8",
-    tag: "",
-    status: "sourcing",
-    blurb: "Both thread sizes in one box, so one SKU covers most scooters on the road. Convex glass, wide field, no vibration blur.",
-    specs: [
-      ["Threads", "8 mm and 10 mm adaptors included"],
-      ["Glass", "Convex, blue anti-glare option"],
-      ["Housing", "ABS, matte black"],
-      ["Stem", "Steel, 10 mm"],
-      ["Packing", "1 pair / box, 50 pairs / carton"]
-    ],
-    bullets: ["One SKU fits most models", "Replaces broken mirrors fast", "Steady at 60 km/h"],
-    idn: { title: "Sepasang Spion Universal", subtitle: "Drat 8 mm &amp; 10 mm · kaca cembung" }
-  },
-
-  {
-    id: "usb-charger",
-    title: "Handlebar USB Charger",
-    subtitle: "2.1 A · waterproof cap",
-    retail: null,
-    wholesale: "Quote",
-    moq: 100,
-    photo: "",
-    icon: "usb",
-    tint: "#EDE7DC",
-    tag: "",
-    status: "sourcing",
-    blurb: "For riders running a phone as a navigation screen. Wired to the bike, capped against rain, 2.1 A so the battery actually climbs.",
-    specs: [
-      ["Output", "5 V / 2.1 A single port"],
-      ["Input", "12–24 V, fused harness"],
-      ["Sealing", "Rubber cap, splash resistant"],
-      ["Mount", "Handlebar clamp 22–28 mm"],
-      ["Packing", "1 pc / box, 100 pcs / carton"]
-    ],
-    bullets: ["Pairs naturally with the phone mount", "Fused harness included", "Tested on 12 V and 24 V bikes"],
-    idn: { title: "Charger USB Handlebar", subtitle: "2,1 A · tutup anti air" }
-  },
-
-  {
-    id: "rain-cover",
-    title: "Scooter Rain Cover",
-    subtitle: "Ripstop nylon · elastic hem",
-    retail: null,
-    wholesale: "Quote",
-    moq: 100,
-    photo: "",
-    icon: "cover",
-    tint: "#E8E4DA",
-    tag: "",
-    status: "sourcing",
-    blurb: "A cover that packs to the size of a fist and keeps the seat dry through a tropical downpour, not just a drizzle.",
-    specs: [
-      ["Fabric", "190T ripstop nylon, PU coated"],
-      ["Size", "M / L / XL, elastic hem"],
-      ["Packed size", "Approx. 20 × 12 cm"],
-      ["Seams", "Taped, lock holes at front and rear"],
-      ["Packing", "1 pc / pouch, 50 pcs / carton"]
-    ],
-    bullets: ["Sells year-round in SEA", "Three sizes cover most scooters", "Bulk price drops sharply at 500 pcs"],
-    idn: { title: "Cover Motor Anti Hujan", subtitle: "Nilon ripstop · karet elastis" }
-  },
-
-  {
-    id: "brake-lever",
-    title: "CNC Brake Lever",
-    subtitle: "6061 alloy · 6-position reach",
-    retail: null,
-    wholesale: "Quote",
-    moq: 100,
-    photo: "",
-    icon: "lever",
-    tint: "#EBE5DA",
-    tag: "",
-    status: "sourcing",
-    blurb: "The upgrade riders buy after the third drop. Machined, not cast, with an adjustable reach that fits small hands.",
-    specs: [
-      ["Material", "6061-T6 CNC, anodised"],
-      ["Reach", "6 positions, tool-free dial"],
-      ["Fit", "Model-specific — send us your bike list"],
-      ["Colours", "Black, silver, gold, red"],
-      ["Packing", "1 pair / box, 50 pairs / carton"]
-    ],
-    bullets: ["Higher margin than plastic parts", "Model list required before quoting", "Colour mix welcome at 300 pairs"],
-    idn: { title: "Tuas Rem CNC", subtitle: "Alloy 6061 · 6 posisi" }
-  },
-
-  {
-    id: "floor-mat",
-    title: "Scooter Floor Mat",
-    subtitle: "Cut-to-model rubber · anti-slip",
-    retail: null,
-    wholesale: "Quote",
-    moq: 200,
-    photo: "",
-    icon: "mat",
-    tint: "#E7E2D9",
-    tag: "",
-    status: "sourcing",
-    blurb: "Cheap to make, cheap to ship, and every delivery rider wears one out. A volume line rather than a margin line.",
-    specs: [
-      ["Material", "Rubber compound, 3 mm"],
-      ["Pattern", "Cut to model — send your bike list"],
-      ["Backing", "Anti-slip texture"],
-      ["Colours", "Black, grey"],
-      ["Packing", "1 pc / bag, 100 pcs / carton"]
-    ],
-    bullets: ["High repeat purchase", "Low unit price, good for mixed containers", "Model list required before quoting"],
-    idn: { title: "Karpet Bordes Motor", subtitle: "Karet potong per model" }
-  },
-
-  /* ---------- 合作工厂系列（兆翔 ZX 型号）---------- */
-
   {
     id: "bar-end-mirror",
     title: "Bar-End Mirror, Billet Alloy",
     subtitle: "6061 billet arm · convex glass · 8 & 10 mm adaptors",
-    retail: null,
-    wholesale: "on request",
-    moq: 30,
-    photo: "",
+    retail: 16.9,
+    wholesale: "$5.50 – 7.20",
+    moq: 50,
+    photo: "assets/img/products/bar-end-mirror.jpg",
     icon: "mirror",
     tint: "#E8E3D8",
     tag: "New",
@@ -308,10 +77,10 @@ window.PRODUCTS = [
     id: "carbon-mirror",
     title: "CNC Carbon-Look Mirror",
     subtitle: "Machined arm · carbon-weave shell · convex glass",
-    retail: null,
-    wholesale: "on request",
+    retail: 26.9,
+    wholesale: "$9.50 – 12.00",
     moq: 30,
-    photo: "",
+    photo: "assets/img/products/carbon-mirror.jpg",
     icon: "mirror",
     tint: "#E4E1DC",
     blurb: "The one buyers ask for by photo. Carbon-weave shell on a machined arm — sells on looks before anyone asks about the spec.",
@@ -335,10 +104,10 @@ window.PRODUCTS = [
     id: "colour-mirror",
     title: "Mirror, Colour Series",
     subtitle: "Snake-skin and rainbow shells · full colour board",
-    retail: null,
-    wholesale: "on request",
+    retail: 18.9,
+    wholesale: "$6.20 – 8.00",
     moq: 50,
-    photo: "",
+    photo: "assets/img/products/colour-mirror.jpg",
     icon: "mirror",
     tint: "#EAE4D8",
     blurb: "One mirror, six shells. Order the colour board and let the shop pick — this is how the colour-series mirrors actually sell.",
@@ -362,10 +131,10 @@ window.PRODUCTS = [
     id: "mirror-crash-ball",
     title: "Mirror with Crash Ball",
     subtitle: "ABS shell · replaceable plastic protector",
-    retail: null,
-    wholesale: "on request",
+    retail: 17.5,
+    wholesale: "$5.80 – 7.50",
     moq: 50,
-    photo: "",
+    photo: "assets/img/products/mirror-crash-ball.jpg",
     icon: "mirror",
     tint: "#E6E2D9",
     blurb: "The plastic ball takes the hit so the mirror does not. Cheap to replace, easy to explain — that is the whole sales pitch.",
@@ -389,10 +158,10 @@ window.PRODUCTS = [
     id: "frame-hook",
     title: "Frame Hook, Bolt-On",
     subtitle: "Steel bracket · M8 bolt · 5 kg load",
-    retail: null,
-    wholesale: "on request",
+    retail: 5.9,
+    wholesale: "$1.80 – 2.40",
     moq: 100,
-    photo: "",
+    photo: "assets/img/products/frame-hook.jpg",
     icon: "hook",
     tint: "#EDE6DC",
     blurb: "Bolts to a frame tube and takes a bag in one motion. The cheapest thing on your list that a rider will actually use every day.",
@@ -416,10 +185,10 @@ window.PRODUCTS = [
     id: "rocker-arm",
     title: "Rocker Arm, Cast Steel",
     subtitle: "OEM-spec replacement · heat treated",
-    retail: null,
-    wholesale: "on request",
+    retail: 11.9,
+    wholesale: "$3.60 – 4.80",
     moq: 50,
-    photo: "",
+    photo: "assets/img/products/rocker-arm.jpg",
     icon: "lever",
     tint: "#E9E4DB",
     blurb: "A wear part, not an accessory. Sells to repair shops because the old one fails, not because the new one looks good.",
@@ -442,10 +211,10 @@ window.PRODUCTS = [
     id: "handguard-adv150",
     title: "Handguard Set, ADV150",
     subtitle: "Aluminium · model-specific · pair",
-    retail: null,
-    wholesale: "on request",
+    retail: 24.9,
+    wholesale: "$8.50 – 11.00",
     moq: 30,
-    photo: "",
+    photo: "assets/img/products/handguard-adv150.jpg",
     icon: "shield",
     tint: "#E7E4DA",
     blurb: "ADV150 is one of the best-selling scooters in Indonesia and Thailand. This is the accessory every owner adds in the first month.",
@@ -468,10 +237,10 @@ window.PRODUCTS = [
     id: "bar-end-slider",
     title: "Bar-End Slider, Anodised",
     subtitle: "Billet alloy + POM cap · black or gold",
-    retail: null,
-    wholesale: "on request",
+    retail: 6.9,
+    wholesale: "$2.20 – 2.90",
     moq: 100,
-    photo: "",
+    photo: "assets/img/products/bar-end-slider.jpg",
     icon: "weight",
     tint: "#EDE8DE",
     blurb: "Protects the bar end when the bike goes down, and adds a bit of weight to calm the buzz. Two jobs, one cheap part.",
@@ -494,10 +263,10 @@ window.PRODUCTS = [
     id: "plate-frame",
     title: "Licence Plate Frame, Titanium",
     subtitle: "Anodised alloy · rainbow finish · universal",
-    retail: null,
-    wholesale: "on request",
+    retail: 4.9,
+    wholesale: "$1.40 – 1.90",
     moq: 200,
-    photo: "",
+    photo: "assets/img/products/plate-frame.jpg",
     icon: "plate",
     tint: "#E8E5DB",
     blurb: "The cheapest thing you can add to an order. Rainbow anodising is what sells it in Thailand and Vietnam right now.",
@@ -516,5 +285,4 @@ window.PRODUCTS = [
       blurb: "Barang termurah yang bisa ditambahkan ke pesanan. Warna rainbow inilah yang laku di Thailand dan Vietnam sekarang."
     }
   }
-
 ];
